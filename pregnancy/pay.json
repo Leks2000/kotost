@@ -1,0 +1,14 @@
+{
+  "_": "Йося+ (Беременность с Йосей): тарифы на пейволе. pay=false до релиза и одобрения ЮKassa (07.12). Включить: api, key, pay=true. Без длинных тире.",
+  "pay": false,
+  "api": "",
+  "key": "",
+  "currency": "RUB",
+  "plans": [
+    {"id": "yosya_month", "title": "Месяц", "amount": 199, "months": 1, "note": "на пробу"},
+    {"id": "yosya_pregnancy", "title": "Вся беременность", "amount": 990, "months": 12, "note": "12 месяцев, до родов и после", "badge": "выгоднее всего", "main": true},
+    {"id": "yosya_forever", "title": "Навсегда", "amount": 1490, "months": null, "note": "и для второго малыша"}
+  ],
+  "methods": ["card", "sbp", "sberpay", "yoomoney"],
+  "terms": "Разовая оплата через ЮKassa, без автосписаний. Код покупок покажем после оплаты: по нему Йося+ восстановится на новом телефоне."
+}
